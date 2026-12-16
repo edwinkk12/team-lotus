@@ -1,0 +1,524 @@
+/* =================================
+   TEAM LOTUS WEBSITE
+   BLACK & GOLD DESIGN
+================================= */
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #090909;
+    color: white;
+    line-height: 1.6;
+}
+
+:root {
+    --gold: #f5bd32;
+    --black: #090909;
+    --dark: #171717;
+}
+
+span {
+    color: var(--gold);
+}
+
+/* NAVIGATION */
+
+header {
+    background: #050505;
+    border-bottom: 2px solid var(--gold);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1400px;
+    margin: auto;
+    padding: 20px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: white;
+    font-size: 27px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.menu-toggle {
+    display: none;
+    color: var(--gold);
+    background: transparent;
+    border: 1px solid var(--gold);
+    padding: 7px 12px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* HOME SECTION */
+
+.hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 50px 20px;
+
+    background:
+        linear-gradient(rgba(0,0,0,0.75),
+                        rgba(0,0,0,0.8)),
+        url("https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=1600")
+        center/cover no-repeat;
+}
+
+.hero-content h1 {
+    font-size: clamp(40px, 7vw, 75px);
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.hero-content p {
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+.gold-text {
+    color: var(--gold);
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.button {
+    display: inline-block;
+    background: var(--gold);
+    color: black;
+    padding: 14px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+/* ABOUT */
+
+.about {
+    background: #111;
+}
+
+.about-text {
+    max-width: 800px;
+    margin: auto;
+    color: #ccc;
+    font-size: 18px;
+}
+
+/* UPCOMING EVENT */
+
+.event {
+    background:
+        linear-gradient(rgba(0,0,0,0.85),
+                        rgba(0,0,0,0.9)),
+        url("https://images.unsplash.com/photo-1506157786151-b8491531f063?w=1400")
+        center/cover;
+}
+
+.event-box {
+    max-width: 650px;
+    margin: 35px auto 0;
+    padding: 40px 25px;
+    border: 2px solid var(--gold);
+    background: rgba(0,0,0,0.88);
+    border-radius: 12px;
+}
+
+.event-small {
+    letter-spacing: 3px;
+    color: var(--gold);
+}
+
+.event-box h3 {
+    font-size: 45px;
+    color: var(--gold);
+    margin-top: 15px;
+}
+
+.event-box h4 {
+    font-size: 30px;
+}
+
+.event-line {
+    height: 2px;
+    background: var(--gold);
+    max-width: 200px;
+    margin: 20px auto;
+}
+
+.host-name {
+    color: var(--gold);
+    font-size: 35px;
+    margin: 10px 0;
+}
+
+.event-time {
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.event-message {
+    color: #ccc;
+    margin-top: 20px;
+}
+
+/* GALLERY */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.gallery-item {
+    background: var(--dark);
+    border: 1px solid #554113;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.gallery-item:hover {
+    transform: translateY(-7px);
+    border-color: var(--gold);
+}
+
+.gallery-item img {
+    display: block;
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.gallery-item h3 {
+    padding: 15px;
+    color: var(--gold);
+}
+
+/* MERCHANDISE */
+
+.merchandise {
+    background: #111;
+}
+
+.shirt-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 60px;
+    margin-top: 40px;
+}
+
+/* T-SHIRT DESIGN */
+
+.shirt {
+    position: relative;
+    width: 300px;
+    height: 340px;
+    background: #171717;
+    clip-path: polygon(
+        25% 0%, 40% 8%, 60% 8%, 75% 0%,
+        100% 20%, 85% 48%, 73% 40%,
+        73% 100%, 27% 100%, 27% 40%,
+        15% 48%, 0% 20%
+    );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    filter: drop-shadow(0 0 12px rgba(245,189,50,0.2));
+}
+
+.shirt-neck {
+    position: absolute;
+    top: 8%;
+    width: 65px;
+    height: 25px;
+    border-bottom: 3px solid var(--gold);
+    border-radius: 50%;
+}
+
+.shirt-design {
+    text-align: center;
+    margin-top: 20px;
+    color: white;
+}
+
+.shirt-logo {
+    color: var(--gold);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.shirt-divider {
+    width: 100px;
+    height: 2px;
+    background: var(--gold);
+    margin: 10px auto;
+}
+
+.shirt-host {
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.shirt-design h3 {
+    font-size: 25px;
+    margin-top: 8px;
+}
+
+.shirt-year {
+    color: var(--gold);
+    font-weight: bold;
+}
+
+.shirt-description {
+    max-width: 350px;
+    text-align: left;
+}
+
+.shirt-description h3 {
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+.shirt-description p {
+    margin-bottom: 15px;
+}
+
+/* LEADERSHIP SECTION */
+
+.team {
+    background: #111;
+}
+
+.leadership-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 35px;
+    margin-top: 40px;
+}
+
+.team-card {
+    width: 100%;
+    max-width: 350px;
+    padding: 35px 25px;
+    background: #080808;
+    border: 1px solid var(--gold);
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.team-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px rgba(245,189,50,0.15);
+}
+
+.crown {
+    font-size: 55px;
+    color: var(--gold);
+    margin-bottom: 12px;
+    text-shadow: 0 0 15px rgba(245,189,50,0.35);
+}
+
+.team-card h3 {
+    color: var(--gold);
+    font-size: 30px;
+    margin: 10px 0;
+}
+
+.team-card h4 {
+    font-size: 15px;
+    letter-spacing: 1px;
+    color: white;
+}
+
+.team-card > p:not(.gold-text) {
+    color: #ccc;
+    margin-top: 15px;
+}
+
+.mastermind {
+    color: var(--gold) !important;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-top: 8px !important;
+}
+
+/* STRATEGIC MASTER CARD */
+
+.strategic-card {
+    border: 2px solid var(--gold);
+    background: linear-gradient(145deg, #19150b, #080808);
+    box-shadow: 0 0 20px rgba(245,189,50,0.12);
+}
+
+.strategic-card .crown {
+    font-size: 65px;
+}
+
+/* CONTACT */
+
+.contact p {
+    margin: 12px 0;
+    color: #ccc;
+}
+
+.contact .button {
+    margin-top: 20px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #030303;
+    text-align: center;
+    padding: 35px 15px;
+    border-top: 2px solid var(--gold);
+}
+
+footer h2 {
+    font-size: 30px;
+}
+
+footer p {
+    color: var(--gold);
+    margin-top: 8px;
+}
+
+.footer-owner {
+    color: #aaa;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 850px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 15px;
+        padding-top: 20px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+
+    .section {
+        padding: 55px 6%;
+    }
+
+    .section h2 {
+        font-size: 28px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item img {
+        height: 250px;
+    }
+
+    .shirt-description {
+        text-align: center;
+    }
+
+    .event-box h3 {
+        font-size: 34px;
+    }
+
+    .host-name {
+        font-size: 28px;
+    }
+
+    .team-card {
+        max-width: 100%;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+}
