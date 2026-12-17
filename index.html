@@ -15,12 +15,15 @@
         <nav class="navbar">
             <a href="#home" class="logo">TEAM <span>LOTUS</span></a>
 
-            <button class="menu-toggle" id="menuToggle">☰</button>
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">☰</button>
 
             <ul class="nav-links" id="navLinks">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About Us</a></li>
                 <li><a href="#event">Next Party</a></li>
+                <li><a href="#suggestions">Suggestions</a></li>
                 <li><a href="#gallery">Gallery</a></li>
                 <li><a href="#merch">Merchandise</a></li>
                 <li><a href="#team">Leadership</a></li>
@@ -83,6 +86,78 @@
                 and unforgettable memories.
             </p>
         </div>
+    </section>
+
+    <!-- PUBLIC SUGGESTIONS -->
+    <section class="section suggestions" id="suggestions">
+
+        <p class="gold-text">YOUR VOICE MATTERS</p>
+        <h2>SUGGEST A <span>VENUE OR PARTY</span></h2>
+
+        <p class="suggest-intro">
+            Tell us where you would like the next Lotus experience
+            to happen, or what kind of party you want us to organize.
+            Your suggestion will be shared publicly with the community.
+        </p>
+
+        <form class="suggestion-form" id="suggestionForm">
+
+            <label for="name">Your Name</label>
+            <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your name"
+                maxlength="60"
+                required
+            >
+
+            <label for="type">Suggestion Type</label>
+
+            <select id="type" name="type" required>
+                <option value="">Choose one</option>
+                <option value="Venue">Venue suggestion</option>
+                <option value="Party">Party or event idea</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label for="suggestion">Your Suggestion</label>
+
+            <textarea
+                id="suggestion"
+                name="suggestion"
+                rows="5"
+                maxlength="1000"
+                placeholder="Tell us the venue or party idea you have in mind..."
+                required
+            ></textarea>
+
+            <button type="submit" class="button" id="submitSuggestion">
+                SEND SUGGESTION
+            </button>
+
+            <p id="formMessage" class="form-message" aria-live="polite"></p>
+
+        </form>
+
+        <!-- PUBLIC SUGGESTIONS BOARD -->
+        <div class="public-suggestions">
+
+            <p class="gold-text">COMMUNITY IDEAS</p>
+            <h2>PUBLIC <span>SUGGESTIONS</span></h2>
+
+            <p class="suggest-board-intro">
+                Discover what the TEAM LOTUS community is suggesting.
+            </p>
+
+            <p id="suggestionStatus" aria-live="polite">
+                Loading suggestions...
+            </p>
+
+            <div id="suggestionList" class="suggestion-list"></div>
+
+        </div>
+
     </section>
 
     <!-- GALLERY -->
@@ -167,6 +242,21 @@
             </div>
 
         </div>
+
+        <div class="tshirt-ad">
+            <h3>WANT THIS T-SHIRT?</h3>
+
+            <p>
+                Get your official Team LOTUS event T-shirt before the next experience.
+                Contact <strong>Ticky</strong> or call/WhatsApp:
+            </p>
+
+            <a href="tel:0701829119" class="button">0701829119</a>
+
+            <p class="ad-note">
+                Black and gold limited edition • 31st December 2026
+            </p>
+        </div>
     </section>
 
     <!-- OUR LEADERSHIP -->
@@ -235,3 +325,4 @@
 
 </body>
 </html>
+
