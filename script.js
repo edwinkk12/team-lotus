@@ -2,7 +2,7 @@
 // TEAM LOTUS WEBSITE JAVASCRIPT
 // ========================================
 
-const API_URL = "https://script.google.com/macros/s/AKfycbzqNi4uNw0CtNPrMpbw8xbOXRwUXQbwamxi2WtK3v7Yw4kSfxOrs6G5BM3Y31BEe_g/exec";
+const API_URL = "https://script.google.com/macros/s/AKfycbwmfZ3UoSSNYb4CpvUN0B8XflGKqRcYbdTX6MtQSzeFuxk2DKk0hH27fbJhpujfcMUm/exec";
 
 // ========================================
 // MOBILE NAVIGATION
@@ -325,4 +325,5 @@ console.log("TEAM LOTUS website loaded successfully!");
 console.log("Vision: Sir Edwin - Chief Strategist");
 console.log("CEO: AJO");
 console.log("Public suggestions board initialized.");
+
 
