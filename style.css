@@ -220,6 +220,170 @@ header {
     margin-top: 20px;
 }
 
+/* SUGGESTIONS SECTION */
+
+.suggestions {
+    background: #0d0d0d;
+}
+
+.suggest-intro {
+    max-width: 700px;
+    margin: 0 auto 30px;
+    color: #ccc;
+}
+
+.suggestion-form {
+    max-width: 650px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    text-align: left;
+}
+
+.suggestion-form label {
+    margin-top: 10px;
+    color: var(--gold);
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.suggestion-form input,
+.suggestion-form select,
+.suggestion-form textarea {
+    width: 100%;
+    padding: 14px;
+    background: #111;
+    color: white;
+    border: 1px solid #554113;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+.suggestion-form input:focus,
+.suggestion-form select:focus,
+.suggestion-form textarea:focus {
+    outline: none;
+    border-color: var(--gold);
+    box-shadow: 0 0 8px rgba(245, 189, 50, 0.25);
+}
+
+.suggestion-form textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.suggestion-form .button {
+    margin-top: 18px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.suggestion-form button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.form-message {
+    text-align: center;
+    margin-top: 10px;
+    font-weight: bold;
+    min-height: 24px;
+}
+
+.form-message.success {
+    color: #65d98b;
+}
+
+.form-message.error {
+    color: #ff7070;
+}
+
+/* PUBLIC SUGGESTIONS BOARD */
+
+.public-suggestions {
+    max-width: 1050px;
+    margin: 75px auto 0;
+    padding-top: 45px;
+    border-top: 1px solid #554113;
+}
+
+.public-suggestions h2 {
+    margin-bottom: 12px;
+}
+
+.suggest-board-intro {
+    color: #ccc;
+    margin-bottom: 25px;
+}
+
+#suggestionStatus {
+    color: var(--gold);
+    margin: 20px 0;
+    font-size: 14px;
+}
+
+.suggestion-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    text-align: left;
+    margin-top: 25px;
+}
+
+.suggestion-card {
+    background: #151515;
+    border: 1px solid #554113;
+    border-radius: 12px;
+    padding: 23px;
+    transition: 0.3s;
+    overflow-wrap: anywhere;
+}
+
+.suggestion-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold);
+    box-shadow: 0 0 15px rgba(245,189,50,0.12);
+}
+
+.suggestion-card-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.suggestion-type {
+    display: inline-block;
+    background: var(--gold);
+    color: #090909;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.suggestion-date {
+    color: #999;
+    font-size: 12px;
+}
+
+.suggestion-card h3 {
+    color: var(--gold);
+    margin-bottom: 10px;
+    font-size: 19px;
+}
+
+.suggestion-card p {
+    color: #ccc;
+    line-height: 1.7;
+    white-space: pre-wrap;
+}
+
 /* GALLERY */
 
 .gallery-grid {
@@ -344,6 +508,43 @@ header {
 
 .shirt-description p {
     margin-bottom: 15px;
+}
+
+/* T-SHIRT ADVERTISEMENT */
+
+.tshirt-ad {
+    max-width: 700px;
+    margin: 45px auto 0;
+    padding: 30px 25px;
+    text-align: center;
+    background: rgba(245, 189, 50, 0.07);
+    border: 1px solid var(--gold);
+    border-radius: 12px;
+}
+
+.tshirt-ad h3 {
+    color: var(--gold);
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+.tshirt-ad p {
+    color: #ccc;
+    margin-bottom: 18px;
+}
+
+.tshirt-ad strong {
+    color: white;
+}
+
+.tshirt-ad .button {
+    margin-bottom: 10px;
+}
+
+.ad-note {
+    font-size: 14px;
+    color: var(--gold) !important;
+    letter-spacing: 1px;
 }
 
 /* LEADERSHIP SECTION */
@@ -482,6 +683,7 @@ footer p {
     .gallery-grid {
         grid-template-columns: repeat(2, 1fr);
     }
+
 }
 
 @media (max-width: 550px) {
@@ -521,4 +723,25 @@ footer p {
     .hero {
         min-height: 500px;
     }
+
+    .tshirt-ad {
+        padding: 22px 15px;
+    }
+
+    .tshirt-ad h3 {
+        font-size: 22px;
+    }
+
+    .suggestion-form .button {
+        width: 100%;
+    }
+
+    .suggestion-list {
+        grid-template-columns: 1fr;
+    }
+
+    .suggestion-card {
+        padding: 18px;
+    }
+
 }
